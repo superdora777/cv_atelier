@@ -1,0 +1,25 @@
+{
+  "fontFamily": {
+    "sans": "\"IBM Plex Sans\", \"Segoe UI\", sans-serif",
+    "serif": "\"Bitter\", \"Georgia\", serif",
+    "mono": "\"IBM Plex Mono\", \"Consolas\", monospace"
+  },
+  "fontSize": {
+    "100": "0.75rem",
+    "200": "0.875rem",
+    "300": "1rem",
+    "400": "1.125rem",
+    "500": "1.25rem",
+    "700": "1.75rem"
+  },
+  "lineHeight": {
+    "tight": "1.2",
+    "base": "1.45",
+    "relaxed": "1.7"
+  },
+  "letterSpacing": {
+    "tight": "-0.01em",
+    "normal": "0",
+    "wide": "0.06em"
+  }
+}

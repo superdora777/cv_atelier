@@ -1,0 +1,54 @@
+{
+  "bg": {
+    "app": "var(--p-color-neutral-50)",
+    "panel": "var(--p-color-neutral-0)",
+    "page": "var(--p-color-neutral-0)",
+    "muted": "var(--p-color-neutral-100)"
+  },
+  "text": {
+    "primary": "var(--p-color-ink-900)",
+    "secondary": "var(--p-color-neutral-700)",
+    "muted": "var(--p-color-neutral-500)",
+    "inverse": "var(--p-color-neutral-0)"
+  },
+  "border": {
+    "subtle": "var(--p-color-neutral-200)",
+    "strong": "var(--p-color-neutral-300)"
+  },
+  "accent": {
+    "base": "var(--p-color-accent-blue)",
+    "heading": "var(--p-color-accent-blue)",
+    "link": "var(--p-color-accent-blue)",
+    "marker": "var(--p-color-accent-blue)",
+    "contrast": "var(--p-color-neutral-0)"
+  },
+  "font": {
+    "body": "var(--p-typography-font-family-sans)",
+    "heading": "var(--p-typography-font-family-serif)",
+    "mono": "var(--p-typography-font-family-mono)",
+    "size-body": "var(--p-typography-font-size-300)",
+    "size-small": "var(--p-typography-font-size-200)",
+    "size-heading": "var(--p-typography-font-size-700)",
+    "line-body": "var(--p-typography-line-height-base)",
+    "line-tight": "var(--p-typography-line-height-tight)",
+    "tracking-label": "var(--p-typography-letter-spacing-wide)"
+  },
+  "space": {
+    "section-gap": "var(--p-spacing-8)",
+    "block-gap": "var(--p-spacing-4)",
+    "inline-gap": "var(--p-spacing-3)",
+    "page-padding": "var(--p-spacing-10)"
+  },
+  "control": {
+    "radius": "var(--p-radius-2)",
+    "height": "2.5rem"
+  },
+  "page": {
+    "width": "210mm",
+    "height": "297mm",
+    "padding": "var(--s-space-page-padding)"
+  },
+  "shadow": {
+    "elevated": "var(--p-shadow-elevated)"
+  }
+}

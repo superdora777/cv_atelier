@@ -1,0 +1,14 @@
+{
+  "space": {
+    "section-gap": "var(--p-spacing-10)",
+    "block-gap": "var(--p-spacing-5)",
+    "inline-gap": "var(--p-spacing-4)",
+    "page-padding": "var(--p-spacing-12)"
+  },
+  "font": {
+    "line-body": "var(--p-typography-line-height-relaxed)"
+  },
+  "control": {
+    "height": "2.75rem"
+  }
+}

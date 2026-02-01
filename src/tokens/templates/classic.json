@@ -1,0 +1,19 @@
+{
+  "layout": "single",
+  "header-align": "left",
+  "name-font": "var(--p-typography-font-family-serif)",
+  "name-size": "2.4rem",
+  "name-letter-spacing": "var(--p-typography-letter-spacing-tight)",
+  "meta-size": "var(--p-typography-font-size-300)",
+  "meta-gap": "var(--p-spacing-2)",
+  "section-title-size": "var(--p-typography-font-size-300)",
+  "section-title-tracking": "var(--p-typography-letter-spacing-wide)",
+  "section-title-transform": "uppercase",
+  "section-gap": "var(--s-space-section-gap)",
+  "entry-gap": "var(--p-spacing-5)",
+  "bullet-style": "disc",
+  "rule": "1px solid var(--s-border-subtle)",
+  "rule-strong": "2px solid var(--s-text-primary)",
+  "header-padding": "var(--p-spacing-4)",
+  "section-title-padding": "var(--p-spacing-2)"
+}

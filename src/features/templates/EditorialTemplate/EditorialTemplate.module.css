@@ -1,0 +1,117 @@
+.cv {
+  display: grid;
+  gap: var(--cv-section-gap);
+  color: var(--s-text-primary);
+  font-family: var(--s-font-body);
+  font-size: var(--s-font-size-body);
+  line-height: var(--s-font-line-body);
+}
+
+.header {
+  display: grid;
+  gap: var(--p-spacing-1);
+  border-bottom: var(--cv-rule-strong);
+  padding-bottom: var(--cv-header-padding);
+}
+
+.headerMain {
+  display: flex;
+  gap: var(--p-spacing-4);
+  align-items: center;
+}
+
+.headerInfo {
+  display: grid;
+  gap: var(--p-spacing-1);
+}
+
+.photo {
+  width: 5.5rem !important;
+  height: 5.5rem !important;
+  border: 1px solid var(--s-border-subtle);
+}
+
+.header h1 {
+  margin: 0;
+  font-family: var(--cv-name-font);
+  font-size: var(--cv-name-size);
+  letter-spacing: var(--cv-name-letter-spacing);
+}
+
+.main {
+  display: grid;
+  grid-template-columns: var(--cv-columns);
+  gap: var(--cv-section-gap);
+}
+
+.primary {
+  display: grid;
+  gap: var(--cv-section-gap);
+}
+
+.sidebar {
+  display: grid;
+  align-content: start;
+  gap: var(--cv-section-gap);
+  background: var(--cv-sidebar-bg);
+  padding: var(--cv-sidebar-padding);
+}
+
+.section {
+  display: grid;
+  gap: var(--s-space-block-gap);
+}
+
+.section h2 {
+  margin: 0;
+  font-size: var(--cv-section-title-size);
+  letter-spacing: var(--cv-section-title-tracking);
+  text-transform: var(--cv-section-title-transform);
+  color: var(--s-accent-heading);
+  border-bottom: var(--cv-rule);
+  padding-bottom: var(--cv-section-title-padding);
+}
+
+.entries {
+  display: grid;
+  gap: var(--cv-entry-gap);
+}
+
+.entry {
+  display: grid;
+  gap: var(--s-space-inline-gap);
+}
+
+.entry h3 {
+  margin: 0;
+  font-family: var(--s-font-heading);
+  font-size: var(--p-typography-font-size-400);
+}
+
+.list {
+  margin: 0;
+  padding-inline-start: var(--p-spacing-5);
+}
+
+.listItem {
+  display: list-item;
+  list-style-type: var(--cv-bullet-style);
+  padding: 0;
+}
+
+.listItem::marker {
+  color: var(--s-accent-marker);
+}
+
+.simpleList {
+  margin: 0;
+  padding: 0;
+}
+
+.simpleListItem {
+  padding: 0;
+}
+
+.cv a {
+  color: var(--s-accent-link);
+}

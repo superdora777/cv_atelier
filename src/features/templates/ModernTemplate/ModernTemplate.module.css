@@ -1,0 +1,114 @@
+.cv {
+  display: grid;
+  gap: var(--cv-section-gap);
+  color: var(--s-text-primary);
+  font-family: var(--s-font-body);
+  font-size: var(--s-font-size-body);
+  line-height: var(--s-font-line-body);
+}
+
+.header {
+  display: grid;
+  gap: var(--s-space-inline-gap);
+  padding: var(--p-spacing-6);
+  border: var(--cv-rule-strong);
+  background: color-mix(in srgb, var(--s-accent-base) 10%, var(--s-bg-page));
+}
+
+.headerMain {
+  display: flex;
+  gap: var(--p-spacing-4);
+  align-items: center;
+}
+
+.headerInfo {
+  display: grid;
+  gap: var(--s-space-inline-gap);
+}
+
+.photo {
+  width: 6rem !important;
+  height: 6rem !important;
+  border: 1px solid var(--s-border-subtle);
+}
+
+.header h1 {
+  margin: 0;
+  font-family: var(--cv-name-font);
+  font-size: var(--cv-name-size);
+  letter-spacing: var(--cv-name-letter-spacing);
+}
+
+.role {
+  color: var(--s-accent-heading);
+  font-weight: 600;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--cv-meta-gap);
+  font-size: var(--cv-meta-size);
+  color: var(--s-text-secondary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--cv-section-gap);
+}
+
+.section {
+  display: grid;
+  gap: var(--s-space-block-gap);
+}
+
+.section h2 {
+  margin: 0;
+  font-size: var(--cv-section-title-size);
+  text-transform: var(--cv-section-title-transform);
+  letter-spacing: var(--cv-section-title-tracking);
+  color: var(--s-accent-heading);
+  border-bottom: var(--cv-rule);
+  padding-bottom: var(--cv-section-title-padding);
+}
+
+.entries {
+  display: grid;
+  gap: var(--cv-entry-gap);
+}
+
+.entry {
+  display: grid;
+  gap: var(--s-space-inline-gap);
+}
+
+.entryHeader {
+  display: grid;
+  gap: var(--p-spacing-1);
+}
+
+.entry h3 {
+  margin: 0;
+  font-size: var(--p-typography-font-size-400);
+  font-family: var(--s-font-heading);
+}
+
+.list {
+  margin: 0;
+  padding-inline-start: var(--p-spacing-5);
+}
+
+.listItem {
+  display: list-item;
+  list-style-type: var(--cv-bullet-style);
+  padding: 0;
+}
+
+.listItem::marker {
+  color: var(--s-accent-marker);
+}
+
+.cv a {
+  color: var(--s-accent-link);
+}

@@ -1,0 +1,8 @@
+{
+  "accent": {
+    "base": "var(--p-color-accent-blue)",
+    "heading": "var(--p-color-accent-blue)",
+    "link": "var(--p-color-accent-blue)",
+    "marker": "var(--p-color-accent-blue)"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "accent": {
+    "base": "var(--p-color-accent-emerald)",
+    "heading": "var(--p-color-accent-emerald)",
+    "link": "var(--p-color-accent-emerald)",
+    "marker": "var(--p-color-accent-emerald)"
+  }
+}

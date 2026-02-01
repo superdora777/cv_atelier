@@ -1,0 +1,20 @@
+{
+  "bg": {
+    "app": "var(--p-color-neutral-900)",
+    "panel": "var(--p-color-ink-800)",
+    "page": "var(--p-color-ink-900)",
+    "muted": "var(--p-color-ink-800)"
+  },
+  "text": {
+    "primary": "var(--p-color-neutral-50)",
+    "secondary": "var(--p-color-neutral-300)",
+    "muted": "var(--p-color-neutral-400)"
+  },
+  "border": {
+    "subtle": "var(--p-color-neutral-700)",
+    "strong": "var(--p-color-neutral-500)"
+  },
+  "shadow": {
+    "elevated": "none"
+  }
+}

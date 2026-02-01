@@ -1,0 +1,20 @@
+{
+  "bg": {
+    "app": "#efeee8",
+    "panel": "#f6f5f0",
+    "page": "#fffdf7",
+    "muted": "#ebe9df"
+  },
+  "text": {
+    "primary": "#1f1f19",
+    "secondary": "#535349",
+    "muted": "#777568"
+  },
+  "border": {
+    "subtle": "#d9d6c8",
+    "strong": "#bebba9"
+  },
+  "shadow": {
+    "elevated": "0 0.5rem 1.5rem color-mix(in srgb, #1f1f19 18%, transparent)"
+  }
+}

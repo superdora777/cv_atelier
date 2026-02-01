@@ -1,0 +1,1 @@
+export { EditorialTemplate } from './EditorialTemplate';

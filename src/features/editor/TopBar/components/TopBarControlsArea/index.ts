@@ -1,0 +1,1 @@
+export { TopBarControlsArea } from './TopBarControlsArea';
