@@ -2,6 +2,9 @@
 
 A resume editor built with React + TypeScript.
 
+
+[Demo](https://superdora777.github.io/cv_atelier/)
+
 ## What it does
 
 - Edit resume content in a sidebar form
